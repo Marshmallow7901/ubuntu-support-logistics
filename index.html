@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubuntu Support Solutions | Logistics & Admin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        :root {
+            --brand: #f97316;
+            --brand-dark: #ea580c;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient {
+            background:
+                radial-gradient(1200px 600px at 10% 20%, rgba(249,115,22,0.25), transparent 60%),
+                linear-gradient(rgba(2,6,23,0.72), rgba(2,6,23,0.78)),
+                url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+        .section-title:after {
+            content: "";
+            display: block;
+            width: 64px;
+            height: 4px;
+            margin-top: 12px;
+            background: linear-gradient(90deg, var(--brand), var(--brand-dark));
+            border-radius: 999px;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: all 600ms ease;
+        }
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .nav-blur {
+            backdrop-filter: blur(10px);
+            background-color: rgba(255,255,255,0.9);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="nav-blur shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tight text-orange-600">
+                UBUNTU <span class="text-slate-800">SUPPORT</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="about.html" class="hover:text-orange-600 transition">About</a>
+                <a href="services.html" class="hover:text-orange-600 transition">Services</a>
+                <a href="insights.html" class="hover:text-orange-600 transition">Insights</a>
+                <a href="contact.html" class="bg-orange-600 text-white px-5 py-2 rounded-lg hover:bg-orange-700 transition">Get Started</a>
+            </div>
+            <button class="theme-toggle hidden md:inline-flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 transition" aria-label="Toggle dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button id="menuBtn" class="md:hidden text-slate-700 text-2xl" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+            <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+            <div class="container mx-auto px-6 py-4 flex flex-col gap-4 font-medium">
+                <a href="about.html" class="hover:text-orange-600 transition">About</a>
+                <a href="services.html" class="hover:text-orange-600 transition">Services</a>
+                <a href="insights.html" class="hover:text-orange-600 transition">Insights</a>
+                <a href="contact.html" class="bg-orange-600 text-white px-5 py-2 rounded-lg hover:bg-orange-700 transition text-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient min-h-[640px] flex items-center text-white">
+        <div class="container mx-auto px-6 grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7">
+                <p class="inline-flex items-center gap-2 text-sm uppercase tracking-widest text-orange-300 mb-5">
+                    <span class="w-2 h-2 rounded-full bg-orange-400"></span> Logistics & Admin Excellence
+                </p>
+                <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-5">Moving Together, <br><span class="text-orange-400">Growing Together.</span></h1>
+                <p class="text-xl mb-8 max-w-2xl text-slate-200">The premier administrative pulse behind South Africa's transport and logistics sector. Grounded in philosophy, driven by efficiency.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#services" class="bg-orange-600 px-8 py-3 rounded-md text-lg font-semibold hover:bg-orange-700 transition">Explore Our Solutions</a>
+                    <a href="#contact" class="glass px-8 py-3 rounded-md text-lg font-semibold hover:bg-white/10 transition">Schedule a Call</a>
+                </div>
+                <div class="mt-10 grid grid-cols-3 gap-6 max-w-xl text-center">
+                    <div class="glass rounded-xl p-4">
+                        <div class="text-3xl font-bold" data-count="24">0</div>
+                        <p class="text-xs text-slate-200">Hour Response</p>
+                    </div>
+                    <div class="glass rounded-xl p-4">
+                        <div class="text-3xl font-bold" data-count="120">0</div>
+                        <p class="text-xs text-slate-200">Fleet Partners</p>
+                    </div>
+                    <div class="glass rounded-xl p-4">
+                        <div class="text-3xl font-bold" data-count="98">0</div>
+                        <p class="text-xs text-slate-200">On‑Time Rate %</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="glass rounded-2xl p-6 shadow-2xl">
+                    <h3 class="text-xl font-bold mb-4">Quick Quote</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="text-sm text-slate-200">Company Name</label>
+                            <input type="text" placeholder="Ubuntu Logistics" class="mt-2 w-full bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-white placeholder:text-slate-300 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+                        </div>
+                        <div>
+                            <label class="text-sm text-slate-200">Email</label>
+                            <input type="email" placeholder="hello@company.co.za" class="mt-2 w-full bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-white placeholder:text-slate-300 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-sm text-slate-200">Service</label>
+                                <select class="mt-2 w-full bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-orange-400">
+                                    <option>Coordination</option>
+                                    <option>Admin & Compliance</option>
+                                    <option>Supply Chain Sync</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-sm text-slate-200">Monthly Loads</label>
+                                <select class="mt-2 w-full bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-orange-400">
+                                    <option>1-25</option>
+                                    <option>26-75</option>
+                                    <option>76+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <a href="thank-you.html" class="block text-center w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-2 rounded-lg transition">Request a Call Back</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 reveal">
+                    <h2 class="text-3xl font-extrabold mb-6 text-slate-900 section-title">Our "Ubuntu" Philosophy</h2>
+                    <p class="text-lg leading-relaxed text-slate-600 mb-6">
+                        "A person is a person through other people." At <strong>Ubuntu Support Solutions</strong>, we believe no business exists in isolation.
+                    </p>
+                    <p class="text-lg leading-relaxed text-slate-600">
+                        In logistics, a delay at the desk is a delay on the N3. We integrate into your business ecosystem to ensure the chain never breaks.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <span class="px-4 py-2 rounded-full bg-orange-50 text-orange-700 text-sm font-semibold">Human‑centered</span>
+                        <span class="px-4 py-2 rounded-full bg-slate-100 text-slate-700 text-sm font-semibold">Reliable</span>
+                        <span class="px-4 py-2 rounded-full bg-slate-100 text-slate-700 text-sm font-semibold">Always-on</span>
+                    </div>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-4 reveal">
+                    <div class="p-6 bg-slate-50 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                        <h3 class="font-bold text-xl mb-2">Resilience</h3>
+                        <p class="text-sm text-slate-600">Built for the unique SA landscape.</p>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                        <h3 class="font-bold text-xl mb-2">Interdependence</h3>
+                        <p class="text-sm text-slate-600">Your success is our destination.</p>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                        <h3 class="font-bold text-xl mb-2">Precision</h3>
+                        <p class="text-sm text-slate-600">Documentation done right, first time.</p>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                        <h3 class="font-bold text-xl mb-2">Visibility</h3>
+                        <p class="text-sm text-slate-600">Clear handovers at every checkpoint.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-extrabold mb-4">Our Specialized Services</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto mb-12">Smart, dependable operations support built for transport and logistics teams.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300 reveal">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-truck-fast text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Logistics Coordination</h3>
+                    <p class="text-slate-600">Bridging the gap between suppliers, drivers, and clients through human-centered communication.</p>
+                    <button class="mt-6 text-orange-600 font-semibold group">Learn more <span class="group-hover:translate-x-1 inline-block transition">→</span></button>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300 reveal">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-file-invoice text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Admin & Compliance</h3>
+                    <p class="text-slate-600">Managing Waybills, PODs, and SARS compliance so your front line never slows down.</p>
+                    <button class="mt-6 text-orange-600 font-semibold group">Learn more <span class="group-hover:translate-x-1 inline-block transition">→</span></button>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300 reveal">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-sync text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Supply Chain Sync</h3>
+                    <p class="text-slate-600">Identifying bottlenecks before they become disruptions using proactive local insight.</p>
+                    <button class="mt-6 text-orange-600 font-semibold group">Learn more <span class="group-hover:translate-x-1 inline-block transition">→</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="insights" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-5 reveal">
+                    <h2 class="text-3xl font-extrabold text-slate-900 section-title">Operations Insights</h2>
+                    <p class="text-slate-600 mt-4">Weekly summaries, compliance alerts, and route health checks. Delivered in a concise dashboard for fast decisions.</p>
+                    <div class="mt-8 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center"><i class="fa-solid fa-chart-line"></i></span>
+                            <div>
+                                <p class="font-semibold">Live KPI tracking</p>
+                                <p class="text-sm text-slate-600">Stay ahead of turnaround times and compliance.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center"><i class="fa-solid fa-bell"></i></span>
+                            <div>
+                                <p class="font-semibold">Smart alerts</p>
+                                <p class="text-sm text-slate-600">Get notified before delays snowball.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center"><i class="fa-solid fa-shield"></i></span>
+                            <div>
+                                <p class="font-semibold">Risk visibility</p>
+                                <p class="text-sm text-slate-600">Improve audit readiness and compliance confidence.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 shadow-sm">
+                        <div class="flex items-center justify-between mb-6">
+                            <h3 class="font-bold">Monthly Performance</h3>
+                            <span class="text-xs px-3 py-1 bg-green-100 text-green-700 rounded-full">Up 12%</span>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-sm mb-1"><span>On-time deliveries</span><span>98%</span></div>
+                                <div class="h-2 bg-slate-200 rounded-full overflow-hidden"><div class="h-full w-[98%] bg-orange-500"></div></div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1"><span>Document accuracy</span><span>96%</span></div>
+                                <div class="h-2 bg-slate-200 rounded-full overflow-hidden"><div class="h-full w-[96%] bg-blue-500"></div></div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1"><span>Driver check-in speed</span><span>92%</span></div>
+                                <div class="h-2 bg-slate-200 rounded-full overflow-hidden"><div class="h-full w-[92%] bg-emerald-500"></div></div>
+                            </div>
+                        </div>
+                        <div class="mt-8 grid sm:grid-cols-3 gap-4 text-center">
+                            <div class="bg-white p-4 rounded-xl border">
+                                <p class="text-sm text-slate-500">Avg. turnaround</p>
+                                <p class="text-2xl font-bold">3.4 hrs</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border">
+                                <p class="text-sm text-slate-500">SLA met</p>
+                                <p class="text-2xl font-bold">99.1%</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border">
+                                <p class="text-sm text-slate-500">Compliance cases</p>
+                                <p class="text-2xl font-bold">0</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold">Frequently Asked Questions</h2>
+                <p class="text-slate-600 mt-2">Quick answers to common logistics admin concerns.</p>
+            </div>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <button class="faq-item w-full text-left bg-white p-5 rounded-xl shadow-sm border border-slate-100 flex items-center justify-between">
+                    <span class="font-semibold">How fast can you onboard our fleet?</span>
+                    <i class="fa-solid fa-chevron-down text-slate-400"></i>
+                </button>
+                <div class="faq-panel hidden text-slate-600 px-5 pb-5">Most fleets are onboarded within 5-7 working days, including compliance checks and workflows.</div>
+
+                <button class="faq-item w-full text-left bg-white p-5 rounded-xl shadow-sm border border-slate-100 flex items-center justify-between">
+                    <span class="font-semibold">Do you support cross-border documentation?</span>
+                    <i class="fa-solid fa-chevron-down text-slate-400"></i>
+                </button>
+                <div class="faq-panel hidden text-slate-600 px-5 pb-5">Yes. We manage cross-border packs, customs handovers, and clearance checklists.</div>
+
+                <button class="faq-item w-full text-left bg-white p-5 rounded-xl shadow-sm border border-slate-100 flex items-center justify-between">
+                    <span class="font-semibold">Can we scale services during peak season?</span>
+                    <i class="fa-solid fa-chevron-down text-slate-400"></i>
+                </button>
+                <div class="faq-panel hidden text-slate-600 px-5 pb-5">Absolutely. Our team scales with your volumes without impacting SLA performance.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-white py-14">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-10 items-center">
+                <div class="md:col-span-7">
+                    <h2 class="text-3xl font-extrabold mb-4">Ready to streamline your operations?</h2>
+                    <p class="text-slate-400 mb-6 italic">"I am because we are." Let's build your future together.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="contact.html" class="bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 rounded-lg font-semibold transition">Book a Strategy Call</a>
+                        <a href="service-pack.html" class="border border-white/20 hover:border-white/40 px-6 py-3 rounded-lg font-semibold transition">Download Service Pack</a>
+                    </div>
+                </div>
+                <div class="md:col-span-5 md:text-right">
+                    <div class="flex md:justify-end space-x-6 mb-6 text-2xl">
+                        <a href="#" class="hover:text-orange-500"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" class="hover:text-orange-500"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="#" class="hover:text-orange-500"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                    <p class="text-sm text-slate-500">&copy; 2026 Ubuntu Support Solutions (Pty) Ltd. Pietermaritzburg, South Africa.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

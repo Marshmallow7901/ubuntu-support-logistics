@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Ubuntu Support Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero {
+            background: linear-gradient(rgba(2,6,23,0.8), rgba(2,6,23,0.8)),
+                url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <nav class="bg-white/90 backdrop-blur shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-extrabold text-orange-600">UBUNTU <span class="text-slate-800">SUPPORT</span></a>
+            <div class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="about.html" class="text-orange-600">About</a>
+                <a href="services.html" class="hover:text-orange-600 transition">Services</a>
+                <a href="insights.html" class="hover:text-orange-600 transition">Insights</a>
+                <a href="contact.html" class="bg-orange-600 text-white px-5 py-2 rounded-lg hover:bg-orange-700 transition">Get Started</a>
+            </div>
+            <button class="theme-toggle hidden md:inline-flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 transition" aria-label="Toggle dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero text-white py-20">
+        <div class="container mx-auto px-6">
+            <p class="uppercase tracking-widest text-sm text-orange-300">About us</p>
+            <h1 class="text-5xl font-extrabold mt-3">Ubuntu at Work</h1>
+            <p class="max-w-2xl text-slate-200 mt-4">We unify people, paperwork, and processes to keep logistics moving across South Africa.</p>
+        </div>
+    </header>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <h2 class="text-3xl font-extrabold">Our Mission</h2>
+                <p class="text-slate-600 mt-4">Deliver dependable admin and logistics coordination that strengthens fleet performance and protects your brand.</p>
+                <ul class="mt-6 space-y-3 text-slate-600">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-orange-600"></i> Fast onboarding and documentation readiness</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-orange-600"></i> Clear, human-first communication</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-orange-600"></i> Consistent compliance checks</li>
+                </ul>
+            </div>
+            <div class="bg-slate-50 rounded-2xl p-8 border">
+                <h3 class="text-xl font-bold">Values in Action</h3>
+                <div class="mt-6 grid grid-cols-2 gap-4 text-sm">
+                    <div class="p-4 bg-white rounded-xl border">Integrity</div>
+                    <div class="p-4 bg-white rounded-xl border">Reliability</div>
+                    <div class="p-4 bg-white rounded-xl border">Efficiency</div>
+                    <div class="p-4 bg-white rounded-xl border">Collaboration</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-slate-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-extrabold">Ready to work together?</h2>
+            <p class="text-slate-600 mt-2">Let’s align your back office with your front line.</p>
+            <div class="mt-6 flex justify-center gap-4">
+                <a href="contact.html" class="bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-700 transition">Book a Call</a>
+                <a href="index.html" class="border border-slate-300 px-6 py-3 rounded-lg font-semibold hover:border-slate-400 transition">Back to Home</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-10">
+        <div class="container mx-auto px-6 text-center text-sm text-slate-400">&copy; 2026 Ubuntu Support Solutions (Pty) Ltd.</div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

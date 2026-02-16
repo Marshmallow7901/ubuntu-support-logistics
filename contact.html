@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Ubuntu Support Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <nav class="bg-white/90 backdrop-blur shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-extrabold text-orange-600">UBUNTU <span class="text-slate-800">SUPPORT</span></a>
+            <div class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="about.html" class="hover:text-orange-600 transition">About</a>
+                <a href="services.html" class="hover:text-orange-600 transition">Services</a>
+                <a href="insights.html" class="hover:text-orange-600 transition">Insights</a>
+                <a href="contact.html" class="text-orange-600">Get Started</a>
+            </div>
+            <button class="theme-toggle hidden md:inline-flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 transition" aria-label="Toggle dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl font-extrabold">Let’s talk logistics</h1>
+            <p class="text-slate-600 mt-2">Tell us about your volumes and we’ll build a support plan.</p>
+        </div>
+    </header>
+
+    <section class="py-14">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-10">
+            <form class="bg-white p-8 rounded-2xl border shadow-sm space-y-4">
+                <div>
+                    <label class="text-sm font-semibold">Company Name</label>
+                    <input type="text" class="mt-2 w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="Ubuntu Logistics" />
+                </div>
+                <div>
+                    <label class="text-sm font-semibold">Email</label>
+                    <input type="email" class="mt-2 w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="hello@company.co.za" />
+                </div>
+                <div>
+                    <label class="text-sm font-semibold">Phone</label>
+                    <input type="tel" class="mt-2 w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="+27 00 000 0000" />
+                </div>
+                <div>
+                    <label class="text-sm font-semibold">How can we help?</label>
+                    <textarea rows="4" class="mt-2 w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="Share your current challenges..."></textarea>
+                </div>
+                <a href="thank-you.html" class="block text-center w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-3 rounded-lg transition">Submit Request</a>
+            </form>
+
+            <div class="bg-slate-900 text-white rounded-2xl p-8 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold">Ubuntu Support Solutions</h3>
+                    <p class="text-slate-300 mt-2">Pietermaritzburg, South Africa</p>
+                    <div class="mt-6 space-y-3 text-slate-200">
+                        <p><i class="fa-solid fa-envelope mr-2 text-orange-400"></i> hello@ubuntusupport.co.za</p>
+                        <p><i class="fa-solid fa-phone mr-2 text-orange-400"></i> +27 00 000 0000</p>
+                        <p><i class="fa-solid fa-clock mr-2 text-orange-400"></i> Mon–Fri, 08:00–17:00</p>
+                    </div>
+                </div>
+                <div class="mt-8 flex gap-4 text-2xl">
+                    <a href="#" class="hover:text-orange-400"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-orange-400"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="#" class="hover:text-orange-400"><i class="fa-solid fa-phone"></i></a>
+                </div>
+                <a href="index.html" class="mt-8 inline-block text-sm text-slate-300 hover:text-white">Back to Home →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-10">
+        <div class="container mx-auto px-6 text-center text-sm text-slate-400">&copy; 2026 Ubuntu Support Solutions (Pty) Ltd.</div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
